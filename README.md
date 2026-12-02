@@ -2,7 +2,7 @@
 
 Descargas de **20 Grimoire**, la app para crear y jugar personajes de rol de fantasía 5e, con hojas de personaje y mesas en línea.
 
-- Web: https://grimorio-d7962.web.app
+- Web: https://app.20grimoire.workers.dev
 - Última versión para Android: en [Releases](../../releases/latest)
 
 Este repositorio solo guarda los instaladores. Para instalar, descarga el archivo `.apk` y ábrelo en tu teléfono Android (8.0 o superior).
